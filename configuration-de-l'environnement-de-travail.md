@@ -16,7 +16,7 @@ git version 2.51.1
 ```bash
 webstorm --version
 ```
-result:
+- Obtenu :
 ```
 WebStorm 2025.2.4
 Build #WS-252.27397.92
@@ -27,17 +27,18 @@ Build #WS-252.27397.92
 ```bash
 node --version
 ```
-result:
+- Obtenu :
 ```
 v22.18.0
 ```
 ### NPM - Gestion de dépendances pour Java script
-- **Installation** : [Il est recommendé d'installer NPM en même temps que Node JS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) [se réferer à l'installation de Node JS](https://nodejs.org/en/download/)
+- **Installation** : [Il est recommendé d'installer NPM en même temps que Node JS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm). 
+[se réferer à l'installation de Node JS](https://nodejs.org/en/download/).
 - **Vérification** :
 ```bash
 npm --version
 ```
-result:
+- Obtenu :
 ```
 11.5.2
 ```
