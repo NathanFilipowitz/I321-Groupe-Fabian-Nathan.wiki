@@ -1,7 +1,7 @@
 # Configuration de l'environnement de travail
 ## Logiciels utilisés
 ### Git - version control system (VCS)
-- **Installation** : https://nodejs.org/en/download/
+- **Installation** : 
 - **Vérification** :
 ```bash
 git --version
@@ -12,6 +12,7 @@ git version 2.51.1
 ```
 ### JetBrains WebStrom - Integrated Development Environment (IDE)
 - **Installation** : https://
+- **Vérification** :
 ```bash
 webstorm --version
 ```
@@ -21,6 +22,8 @@ WebStorm 2025.2.4
 Build #WS-252.27397.92
 ```
 ### Node JS - Framework js
+- **Installation** : https://nodejs.org/en/download/
+- **Vérification** :
 ```bash
 node --version
 ```
@@ -29,6 +32,8 @@ result:
 v22.18.0
 ```
 ### NPM - Gestion de dépendances pour Java script
+- **Installation** : [Il est recommendé d'installer NPM en même temps que Node JS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+- **Vérification** :
 ```bash
 npm --version
 ```
