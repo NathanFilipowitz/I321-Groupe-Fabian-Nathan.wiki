@@ -1,7 +1,7 @@
 # Configuration de l'environnement de travail
 ## Logiciels utilisés
 ### Git - version control system (VCS)
-- **Installation** : 
+- **Installation** : https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 - **Vérification** :
 ```bash
 git --version
@@ -11,7 +11,7 @@ git --version
 git version 2.51.1
 ```
 ### JetBrains WebStrom - Integrated Development Environment (IDE)
-- **Installation** : https://
+- **Installation** : https://www.jetbrains.com/help/webstorm/installation-guide.html#standalone
 - **Vérification** :
 ```bash
 webstorm --version
