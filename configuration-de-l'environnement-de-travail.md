@@ -1,14 +1,17 @@
 # Configuration de l'environnement de travail
 ## Logiciels utilisés
 ### Git - version control system (VCS)
+- **Installation** : https://nodejs.org/en/download/
+- **Vérification** :
 ```bash
 git --version
 ```
-result:
+- **Obtenu** :
 ```
 git version 2.51.1
 ```
 ### JetBrains WebStrom - Integrated Development Environment (IDE)
+- **Installation** : https://
 ```bash
 webstorm --version
 ```
