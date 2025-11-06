@@ -32,7 +32,7 @@ result:
 v22.18.0
 ```
 ### NPM - Gestion de dépendances pour Java script
-- **Installation** : [Il est recommendé d'installer NPM en même temps que Node JS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+- **Installation** : [Il est recommendé d'installer NPM en même temps que Node JS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) [se réferer à l'installation de Node JS](https://nodejs.org/en/download/)
 - **Vérification** :
 ```bash
 npm --version
