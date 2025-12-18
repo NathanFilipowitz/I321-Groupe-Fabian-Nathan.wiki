@@ -250,7 +250,7 @@ Notre route **PUT** pour modifier la pizza du jour :
 
 ## Justification
 Cette route est dynamique. Elle permet de :
-- Changer quelle pizza est "l'offre du jour" en envoyant spécifiant dans le body `new_id`.
+- Changer quelle pizza est "l'offre du jour" en spécifiant dans le body `new_id`.
 - Modifier directement les informations de la pizza qui possède actuellement la variable `is_offer = 1`.
 
 ---
