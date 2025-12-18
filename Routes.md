@@ -12,8 +12,8 @@ Notre route **GET** de toutes les pizzas:
     "data": [
         {
             "id": 1,
-            "name": "Clasiksss Pepperoniii",
-            "price": "1.99",
+            "name": "Margherita",
+            "price": "14.90",
             "is_offer": 0
         },
         ...
